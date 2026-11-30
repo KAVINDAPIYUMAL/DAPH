@@ -134,7 +134,7 @@ export default function Navbar() {
               >
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/create-request-claim-barcode"
+                    href="/planning/create-barcode"
                     onClick={handleLinkClick}
                   >
                     Create Request Claim Barcode
@@ -159,7 +159,10 @@ export default function Navbar() {
                   </Link>
                 </div>
                 <div className={styles.dropdownItem}>
-                  <Link href="/request-claim-confirm" onClick={handleLinkClick}>
+                  <Link
+                    href="/planning/confirm-request-claims"
+                    onClick={handleLinkClick}
+                  >
                     Request Claim Confirm
                   </Link>
                 </div>

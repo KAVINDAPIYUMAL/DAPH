@@ -1,0 +1,277 @@
+.pageWrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+.formCard {
+  background-color: #ffffff;
+  padding: 20px 24px 28px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  min-width: 0;
+}
+
+.filterRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  min-width: 0;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #212529;
+  margin: 0;
+}
+
+.dateBoxWrap {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.grayInput {
+  background-color: #e9ecef;
+  color: #212529;
+}
+
+.activeDateInput {
+  border-color: #4dabf7;
+  box-shadow: 0 0 0 2px rgba(77, 171, 247, 0.35);
+}
+
+.decadePopup {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 224px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+  padding: 6px 8px 8px;
+  z-index: 95;
+}
+
+.decadePopup::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 16px;
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  border-left: 1px solid #dee2e6;
+  border-top: 1px solid #dee2e6;
+  transform: rotate(45deg);
+}
+
+.popupHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 2px 8px;
+}
+
+.navArrowBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #495057;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.navArrowBtn:hover {
+  background-color: #f1f3f5;
+  color: #111111;
+}
+
+.headerTitleBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #212529;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.headerTitleBtn:hover {
+  background-color: #f1f3f5;
+}
+
+.decadeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+
+.decadeCell {
+  height: 36px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 400;
+  color: #212529;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.decadeCell:hover:not(.selectedCell) {
+  background-color: #f1f3f5;
+}
+
+.monthGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.monthCell {
+  height: 34px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 12.5px;
+  color: #212529;
+  cursor: pointer;
+}
+
+.monthCell:hover:not(.selectedCell) {
+  background-color: #f1f3f5;
+}
+
+.weekRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #f1f3f5;
+  margin-bottom: 3px;
+}
+
+.weekLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+}
+
+.dayCell {
+  height: 28px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 12px;
+  color: #212529;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dayCell:hover:not(.selectedCell) {
+  background-color: #f1f3f5;
+}
+
+.mutedCell {
+  color: #adb5bd;
+}
+
+.matchedCell {
+  background-color: #e7f1ff;
+}
+
+.selectedCell {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.graySelectWrap {
+  width: 100%;
+  min-width: 0;
+}
+
+.graySelectWrap button,
+.graySelectWrap input,
+.graySelectWrap div {
+  border-radius: 0;
+}
+
+.graySelectWrap button {
+  background-color: #f8f9fa;
+  border: 1px solid #f1f3f5;
+  height: 38px;
+}
+
+.actionCol {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  min-width: 0;
+}
+
+.printBtn {
+  height: 38px;
+  border-radius: 0;
+}
+
+.bottomDivider {
+  margin-top: 26px;
+  border-top: 1px solid #dee2e6;
+  width: 100%;
+}
+
+.feedbackText {
+  margin-top: 12px;
+  margin-bottom: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #660000;
+}
+
+@media screen and (max-width: 960px) {
+  .formCard {
+    padding: 16px;
+  }
+
+  .filterRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
