@@ -1,0 +1,186 @@
+.pageWrapper {
+  width: 100%;
+  min-height: calc(100vh - 110px);
+  padding: 0 24px 48px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+  .pageWrapper {
+    padding: 0 44px 56px 44px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pageWrapper {
+    padding: 0 64px 64px 64px;
+  }
+}
+
+.card {
+  width: 100%;
+  max-width: 1320px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), 0 1px 4px rgba(0, 0, 0, 0.14);
+  padding: 22px 24px 28px 24px;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 24px 32px 32px 32px;
+  }
+}
+
+.heading {
+  margin: 0 0 20px 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.3;
+}
+
+.controlsRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .controlsRow {
+    grid-template-columns: minmax(200px, 1.15fr) minmax(200px, 1.15fr) auto auto;
+    gap: 16px;
+    align-items: end;
+  }
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.selectInput {
+  width: 100%;
+  height: 38px;
+  padding: 0 32px 0 12px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #4b5563;
+  background-color: #ececec;
+  border: 1px solid #d1d5db;
+  border-radius: 3px;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 11px center;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.selectInput:hover,
+.selectInput:focus {
+  border-color: #9ca3af;
+}
+
+.viewBtn {
+  height: 38px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 3px;
+  background-color: #7cc3cf;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.viewBtn:hover {
+  background-color: #65b2bf;
+}
+
+.viewBtn:active {
+  background-color: #54a2b0;
+}
+
+.addBtn {
+  height: 38px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 3px;
+  background-color: #82c98a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  justify-self: start;
+  transition: background-color 0.15s ease;
+}
+
+@media (min-width: 768px) {
+  .addBtn {
+    justify-self: end;
+  }
+}
+
+.addBtn:hover {
+  background-color: #6bb974;
+}
+
+.addBtn:active {
+  background-color: #5aa863;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-top: 1px solid #d1d5db;
+  padding-top: 14px;
+}
+
+.table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table thead tr {
+  border-top: 1px solid #d1d5db;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.table th {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.table tbody {
+  height: 36px;
+  border-bottom: 1px solid #d1d5db;
+}
