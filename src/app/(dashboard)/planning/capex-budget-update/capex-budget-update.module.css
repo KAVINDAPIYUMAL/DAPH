@@ -1,0 +1,520 @@
+.pageWrapper {
+  width: 100%;
+  padding: 16px 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px 22px 28px;
+}
+
+.pageTitle {
+  margin: 0 0 20px;
+  padding-bottom: 14px;
+  font-size: 26px;
+  font-weight: 500;
+  color: #212529;
+  line-height: 1.25;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* 4-Column Form Grid */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 20px;
+  align-items: start;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  position: relative;
+}
+
+.label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #212529;
+}
+
+.pickerBox {
+  position: relative;
+  width: 100%;
+}
+
+/* Gray Inputs */
+.grayBoxInput {
+  width: 100%;
+  height: 42px;
+  padding: 7px 14px;
+  font-size: 16px;
+  color: #212529;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.grayBoxInput::placeholder {
+  color: #7a8288;
+}
+
+.grayBoxInput:hover {
+  background-color: #dde2e6;
+  border-color: #80bdff;
+}
+
+.grayBoxInput:focus {
+  background-color: #e9ecef;
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+.yearBoxInput {
+  cursor: pointer;
+}
+
+.activeFocusRing {
+  background-color: #e9ecef;
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+/* Year Picker Popup */
+.yearPopup {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 260px;
+  background-color: #ffffff;
+  border: 1px solid #d0d5dd;
+  border-radius: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 12px 14px 14px;
+  z-index: 50;
+}
+
+.yearPopup::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 24px;
+  width: 12px;
+  height: 12px;
+  background-color: #ffffff;
+  border-top: 1px solid #d0d5dd;
+  border-left: 1px solid #d0d5dd;
+  transform: rotate(45deg);
+}
+
+.yearPopupHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.decadeNavBtn {
+  width: 30px;
+  height: 30px;
+  background-color: transparent;
+  color: #333333;
+  border: none;
+  border-radius: 0;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.decadeNavBtn:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.decadeTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #212529;
+}
+
+.yearGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.yearCellBtn {
+  height: 38px;
+  background-color: #ffffff;
+  color: #212529;
+  border: none;
+  border-radius: 0;
+  font-size: 15.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.yearCellBtn:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.yearOutside {
+  color: #9aa0a6;
+}
+
+.yearSelected,
+.yearSelected:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Searchable Select Trigger & Dropdown */
+.selectTrigger {
+  width: 100%;
+  height: 42px;
+  padding: 7px 14px;
+  font-size: 16px;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.selectTrigger:hover {
+  background-color: #d6dde3;
+  border-color: #80bdff;
+}
+
+.selectTriggerOpen {
+  background-color: #e9ecef;
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+.placeholderText {
+  color: #7a8288;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selectedText {
+  color: #212529;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caret {
+  font-size: 11px;
+  color: #5c636a;
+  flex-shrink: 0;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 500px;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+  z-index: 40;
+}
+
+.searchOnlyMenu {
+  width: 100%;
+  max-width: 100%;
+  padding: 4px;
+}
+
+.searchWrap {
+  padding: 8px;
+  background-color: #ffffff;
+}
+
+.searchOnlyMenu .searchWrap {
+  padding: 6px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 36px;
+  padding: 5px 10px;
+  font-size: 15.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 2px solid #80bdff;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+.actionRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 8px 8px;
+  gap: 8px;
+  background-color: #ffffff;
+}
+
+.actionBtn {
+  min-height: 44px;
+  padding: 5px 8px;
+  font-size: 15px;
+  color: #212529;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.actionBtn:hover {
+  background-color: #e2e6ea;
+  color: #000000;
+}
+
+.optionsList {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0 6px;
+  max-height: 230px;
+  overflow-y: auto;
+}
+
+.emptyOption {
+  padding: 8px 14px;
+  font-size: 15px;
+  color: #6c757d;
+}
+
+.optionItem {
+  padding: 9px 16px;
+  font-size: 15.5px;
+  color: #212529;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.optionItem:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.optionSelected {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.optionSelected:hover {
+  background-color: #0b5ed7;
+  color: #ffffff;
+}
+
+.checkMark {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Extra-Large Action Icons Row Under Fields */
+.miniActionsRow {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.downloadIconBtn {
+  padding: 0;
+  background: transparent;
+  color: #2d89ef;
+  border: none;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.downloadIconBtn:hover {
+  color: #1864ab;
+  transform: scale(1.1);
+}
+
+.plusIconBtn {
+  padding: 0;
+  background: transparent;
+  color: #5cb85c;
+  border: none;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.plusIconBtn:hover {
+  color: #3d8b3d;
+  transform: scale(1.1);
+}
+
+.trashIconBtn {
+  padding: 0;
+  background: transparent;
+  color: #ff6b6b;
+  border: none;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.trashIconBtn:hover {
+  color: #e03131;
+  transform: scale(1.1);
+}
+
+.gridBlueIconBtn {
+  padding: 0;
+  background: transparent;
+  color: #6f7bf7;
+  border: none;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.gridBlueIconBtn:hover {
+  color: #4c57d6;
+  transform: scale(1.1);
+}
+
+.blueEditSquareBtn {
+  padding: 0;
+  background: transparent;
+  color: #2d89ef;
+  border: none;
+  border-radius: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.blueEditSquareBtn:hover {
+  color: #1864ab;
+  transform: scale(1.1);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Modal */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modalBox {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 0;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+}
+
+.modalTitle {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.modalText {
+  margin: 0 0 18px;
+  font-size: 16px;
+  color: #495057;
+}
+
+.okBtn {
+  padding: 8px 22px;
+  background-color: #0d6efd;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.okBtn:hover {
+  background-color: #0b5ed7;
+}
