@@ -486,7 +486,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/commercial-advance-account-category-configuration"
+                    href="/configuration/advance-account-category"
                     onClick={handleLinkClick}
                   >
                     Commercial Advance Account Category Configuration
