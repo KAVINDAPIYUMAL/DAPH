@@ -472,7 +472,7 @@ export default function Navbar() {
                 className={`${styles.dropdownMenu} ${openDropdown === "config" ? styles.show : ""}`}
               >
                 <div className={styles.dropdownItem}>
-                  <Link href="/user-config" onClick={handleLinkClick}>
+                  <Link href="/configuration/user" onClick={handleLinkClick}>
                     User Configuration
                   </Link>
                 </div>

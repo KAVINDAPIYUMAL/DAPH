@@ -36,7 +36,7 @@ export default function MainDashboard() {
     {
       title: "User Configuration",
       image: "/images/userconfiguration.jpg",
-      route: "/user-config",
+      route: "/configuration/user",
     },
     {
       title: "Daily Diary",
