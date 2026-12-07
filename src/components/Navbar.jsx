@@ -478,7 +478,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/area-code-configuration"
+                    href="/configuration/area-code"
                     onClick={handleLinkClick}
                   >
                     Area Code Configuration

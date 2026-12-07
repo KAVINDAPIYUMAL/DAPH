@@ -1,0 +1,268 @@
+.pageStack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mainCard {
+  background-color: #ffffff;
+  padding: 20px 24px 26px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.topControlsRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+}
+
+.filterLeftGroup {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.vsSelectWrap {
+  width: 260px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.vsSelectWrap button,
+.vsSelectWrap input,
+.vsSelectWrap div {
+  border-radius: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.vsSelectWrap button {
+  background-color: #f8f9fa;
+  border: 1px solid #f1f3f5;
+  height: 36px;
+  font-size: 13px;
+  width: 100%;
+}
+
+.viewDataBtn {
+  height: 36px;
+  padding: 0 28px;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #39b3c7;
+  border: 1px solid #39b3c7;
+  border-radius: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.viewDataBtn:hover {
+  background-color: #2f9eb0;
+  border-color: #2f9eb0;
+}
+
+.addAreaCodeBtn {
+  height: 36px;
+  padding: 0 18px;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #48a84b;
+  border: 1px solid #48a84b;
+  border-radius: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.addAreaCodeBtn:hover {
+  background-color: #3d9240;
+  border-color: #3d9240;
+}
+
+/* Initial Empty Table Before View Data */
+.emptyHeaderTableWrap {
+  margin-top: 22px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.emptyHeaderTable {
+  width: 100%;
+  min-width: 360px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  color: #212529;
+}
+
+.emptyHeaderTable th {
+  text-align: left;
+  font-weight: 600;
+  padding: 12px 14px;
+  border-top: 1px solid #dee2e6;
+  border-bottom: 1px solid #dee2e6;
+  background-color: #ffffff;
+}
+
+.emptyHeaderTable th:first-child {
+  width: 44%;
+}
+
+/* DataTable Container After View Data */
+.tableContainer {
+  margin-top: 22px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableContainer button,
+.tableContainer input {
+  border-radius: 0;
+}
+
+.editIconBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #0d6efd;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.editIconBtn:hover {
+  color: #0a58ca;
+}
+
+.feedbackText {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #660000;
+  word-break: break-word;
+}
+
+/* Modal Form */
+.modalFormStack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.modalFieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.modalLabel {
+  font-size: 14px;
+  font-weight: 400;
+  color: #212529;
+}
+
+.modalInput {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.modalInput::placeholder {
+  color: #6c757d;
+}
+
+.modalFooterBar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.modalBtn {
+  border-radius: 0;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13.5px;
+}
+
+@media screen and (max-width: 768px) {
+  .mainCard {
+    padding: 14px 12px 20px;
+  }
+
+  .topControlsRow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .filterLeftGroup {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .vsSelectWrap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .viewDataBtn,
+  .addAreaCodeBtn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .emptyHeaderTableWrap,
+  .tableContainer {
+    margin-top: 16px;
+  }
+
+  .modalFooterBar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .modalBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
