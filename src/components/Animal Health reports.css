@@ -1,0 +1,349 @@
+/* Main Page */
+.animal-report-page {
+  width: 86%;
+  margin: 0 auto 25px;
+  position: relative;
+  top: -30px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  font-size: 11px;
+}
+
+/* Filter Section */
+.report-filter {
+  background: #fff;
+  border: 1px solid #c3c3c3;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  min-height: 210px;
+  padding: 29px 26px 24px;
+  margin-bottom: 11px;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  align-items: end;
+  margin-bottom: 35px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 500px;
+}
+
+.filter-group label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.filter-group select,
+.filter-group button {
+  width: 80%;
+  height: 36px;
+  min-height: 36px;
+  line-height: 36px;
+  padding: 3px 10px;
+  border: 1px solid transparent;
+  background-color: #f8f9fa;
+  color: #333;
+  font-size: 13px;
+  outline: none;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.filter-group button {
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.filter-group button span:last-child {
+  color: #777;
+  font-size: 11px;
+}
+
+.filter-group select:disabled {
+  color: #777;
+  cursor: not-allowed;
+}
+
+.filter-group select option {
+  color: #222;
+  background: #fff;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.filter-group select option:checked {
+  color: #fff;
+  background: #0a84ff;
+}
+
+.view-data-btn {
+  width: 34%;
+  height: 30px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.view-data-btn:hover {
+  background-color: #218838;
+}
+
+/* Report Container */
+.report-container {
+  background: #fff;
+  border: 1px solid #c3c3c3;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  padding: 19px 26px 20px;
+  min-height: 480px;
+}
+
+.report-main-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+
+/* Excel Button */
+.excel-section {
+  margin-top: 78px;
+  margin-bottom: 190px;
+}
+
+.excel-btn {
+  background: white;
+  border: 1px solid #555;
+  padding: 5px 13px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Report Content */
+.report-content {
+  width: 100%;
+}
+
+.report-content h5 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.report-content h5.immunization-heading {
+  font-size: 13px;
+}
+
+.sub-heading {
+  font-size: 13px;
+  margin: 0 0 18px;
+  font-weight: 500;
+}
+
+.vaccination-sub-heading {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+.section-heading {
+  border-top: 1px solid #ddd;
+  padding-top: 14px;
+  margin-top: 10px !important;
+}
+
+.report-content h5.disease-notification-heading {
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.report-sub-heading {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.obligatory-sub-heading {
+  margin-bottom: 60px;
+}
+
+.disease-occurrence-sub-heading {
+  margin-bottom: 72px;
+}
+
+/* Tables */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 18px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 12px;
+  text-align: center;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #dedede;
+  padding: 10px 8px;
+  height: 42px;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.report-table th {
+  font-weight: 700;
+}
+
+.report-table tbody td {
+  height: 52px;
+}
+
+/* Field Vaccination */
+.vaccination-table {
+  min-width: 0;
+}
+
+.vaccination-table tr > :first-child {
+  width: 8%;
+}
+
+.vaccination-table th {
+  height: 52px;
+}
+
+/* Vaccine Return */
+.vaccine-return-table {
+  min-width: 1000px;
+}
+
+.vaccine-return-table th:nth-child(4) span {
+  display: block;
+  white-space: nowrap;
+  line-height: 1.3;
+  letter-spacing: 0.4px;
+  word-spacing: 2px;
+}
+
+.vaccine-return-table .balance-doses-heading span {
+  display: block;
+  white-space: nowrap;
+}
+
+.opening-doses-heading span {
+  display: block;
+  white-space: nowrap;
+}
+
+.vaccine-return-table .opening-doses-heading {
+  text-align: center;
+}
+
+.vaccine-return-table th {
+  height: 52px;
+}
+
+/* Obligatory Reporting */
+.obligatory-table {
+  min-width: 650px;
+}
+
+.obligatory-divider {
+  border: 0;
+  border-top: 1px solid #dedede;
+  margin: 0 0 18px;
+}
+
+.obligatory-table th:first-child,
+.obligatory-table td:first-child {
+  text-align: left;
+}
+
+/* Disease Occurrence */
+.disease-table {
+  min-width: 850px;
+}
+
+.disease-table thead tr:first-child th:first-child {
+  width: 5%;
+}
+
+.disease-table th {
+  height: 52px;
+}
+
+/* Report Note */
+.report-note {
+  font-size: 12px;
+  margin-top: -14px;
+  margin-bottom: 0;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+  word-spacing: 1px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .animal-report-page {
+    width: 96%;
+  }
+
+  .filter-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .filter-group label {
+    font-size: 12px;
+  }
+
+  .filter-group select,
+  .filter-group button {
+    font-size: 12px;
+  }
+
+  .view-data-btn {
+    width: 80%;
+    height: 24px;
+    font-size: 12px;
+  }
+
+  .report-container {
+    padding: 10px 6px;
+  }
+
+  .report-main-title {
+    font-size: 14px;
+  }
+
+  .excel-section {
+    margin-top: 30px;
+    margin-bottom: 45px;
+  }
+
+  .report-content h5 {
+    font-size: 11px;
+  }
+
+  .report-table {
+    font-size: 10px;
+  }
+
+  .report-note {
+    font-size: 10px;
+  }
+}
