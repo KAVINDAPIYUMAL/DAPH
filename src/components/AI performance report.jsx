@@ -377,13 +377,7 @@ export default function AIPerformanceReport() {
                 ))}
               </tr>
             </thead>
-            <tbody>
-              <tr className="aiEmptyTableRow" aria-hidden="true">
-                {TABLE_HEADERS.map((header) => (
-                  <td key={header} />
-                ))}
-              </tr>
-            </tbody>
+            <tbody />
           </table>
         </div>
 
