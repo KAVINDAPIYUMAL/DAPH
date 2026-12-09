@@ -1,0 +1,144 @@
+.animalSoldReport {
+  width: 86%;
+  margin: -24px auto -60px;
+  color: #202020;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+}
+
+.soldReportFilter {
+  background: #fff;
+  border: 1px solid #c8c8c8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+.soldReportFilter {
+  min-height: 229px;
+  margin-bottom: 5px;
+  padding: 11px 19px 12px;
+}
+
+.soldReportFilter h1 {
+  margin: 0;
+  padding: 0 0 5px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.soldReportFilter form {
+  padding: 8px 12px 0 0;
+}
+
+.soldFilterGrid {
+  display: grid;
+  grid-template-columns: 280px 280px 1fr;
+  column-gap: 8px;
+  align-items: end;
+}
+
+.soldReportFilter form::after {
+  display: block;
+  margin-top: 35px;
+  height: 15px;
+  background: linear-gradient(
+    to bottom,
+    #ededed 0,
+    #ededed 1px,
+    transparent 1px,
+    transparent 14px,
+    #f2f2f2 14px,
+    #f2f2f2 15px
+  );
+  content: "";
+}
+
+.soldFilterField {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 400;
+  color: #4b4b4b;
+}
+
+.soldFilterField select {
+  width: 100%;
+  height: 28px;
+  min-width: 0;
+  padding: 2px 28px 2px 10px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background-color: #f5f6f7;
+  color: #262626;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.soldFilterField select:has(option:first-child:checked) {
+  color: #aaa;
+  font-weight: 400;
+}
+
+
+.soldViewButton {
+  width: 30%;
+  height: 28px;
+  justify-self: start;
+  border: 0;
+  border-radius: 0;
+  background: #63bfd1;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.soldViewButton:hover {
+  background: #52aec0;
+}
+
+.soldReportTableBox {
+  padding: 0;
+}
+
+.soldReportTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 12px;
+  color: #202020;
+}
+
+.soldReportTable th {
+  height: 30px;
+  border: 0;
+  border-bottom: 1px solid #dedede;
+  padding: 4px 8px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.soldReportTable th:nth-child(1) {
+  width: 20%;
+}
+
+.soldReportTable th:nth-child(2) {
+  width: 26%;
+}
+
+.soldReportTable th:nth-child(3) {
+  width: 15%;
+}
+
+.soldReportTable th:nth-child(4) {
+  width: 19%;
+}
+
+.soldReportTable th:nth-child(5) {
+  width: 20%;
+}
