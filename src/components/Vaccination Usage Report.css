@@ -1,0 +1,420 @@
+.vaccinationUsageReport {
+  width: 87%;
+  margin: -23px auto 0;
+  color: #17212b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.vaccinationUsageFilterCard,
+.vaccinationUsageTableCard {
+  border: 1px solid #c8c8c8;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+.vaccinationUsageFilterCard {
+  width: 100%;
+  min-height: 300px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 8px 12px 31px;
+}
+
+.vaccinationUsageTitle {
+  margin: 0;
+  padding: 0 0 7px;
+  border-bottom: 1px solid #e3e3e3;
+  color: #17212b;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+.vaccinationUsageFilterGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 40px;
+  margin-top: 24px;
+}
+
+.vaccinationUsageField {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  color: #17212b;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.vaccinationUsageField select,
+.vaccinationUsageField input,
+.vaccinationUsageLocationTrigger {
+  width: 100%;
+  height: 40px;
+  min-width: 0;
+  padding: 2px 8px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: #e9ecef;
+  color: #34404b;
+  font: inherit;
+  font-size: 11px;
+}
+
+.vaccinationUsageField select,
+.vaccinationUsageField input {
+  width: 85%;
+}
+
+.vaccinationUsageField select {
+  appearance: none;
+  padding-right: 24px;
+  background-color: #f5f6f7;
+  color: #9299a0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.vaccinationUsageLocationPicker {
+  position: relative;
+  width: 85%;
+}
+
+.vaccinationUsageLocationTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f6f7;
+  color: #9299a0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.vaccinationUsageLocationTrigger:focus-visible {
+  outline: 2px solid #80bdff;
+  outline-offset: 1px;
+}
+
+.vaccinationUsageLocationValue {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vaccinationUsageLocationValue strong {
+  color: #34404b;
+  font-weight: 700;
+}
+
+.vaccinationUsageLocationPlaceholder {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.vaccinationUsageLocationCaret {
+  width: 0;
+  height: 0;
+  margin-left: 8px;
+  border-top: 4px solid #9299a0;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  flex: 0 0 auto;
+}
+
+.vaccinationUsageLocationOptions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  width: max-content;
+  min-width: 100%;
+  max-width: min(420px, calc(100vw - 24px));
+  max-height: 300px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 1px solid #b8b8b8;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.vaccinationUsageLocationOption {
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  gap: 4px;
+  padding: 3px 8px;
+  border: 0;
+  background: #fff;
+  color: #7a7f85;
+  font: inherit;
+  font-size: 9px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.vaccinationUsageLocationOption strong {
+  color: #222;
+  font-weight: 700;
+}
+
+.vaccinationUsageLocationOption:hover,
+.vaccinationUsageLocationOption:focus-visible,
+.vaccinationUsageLocationOptionSelected {
+  outline: none;
+  background: #087cff;
+  color: #d7e8ff;
+}
+
+.vaccinationUsageLocationOption:hover strong,
+.vaccinationUsageLocationOption:focus-visible strong,
+.vaccinationUsageLocationOptionSelected strong {
+  color: #fff;
+}
+
+.vaccinationUsageField:nth-child(3) input,
+.vaccinationUsageField:nth-child(4) input {
+  border-color: #aaa;
+  font-size: 14px;
+}
+
+.vaccinationUsageField:nth-child(1),
+.vaccinationUsageField:nth-child(2) {
+  position: relative;
+}
+
+.vaccinationUsageField:nth-child(2)::after {
+  position: absolute;
+  right: calc(15% + 8px);
+  bottom: 20px;
+  width: 0;
+  height: 0;
+  border-top: 4px solid #9299a0;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  content: "";
+  pointer-events: none;
+}
+
+.vaccinationUsageViewButton {
+  width: 100%;
+  height: 44px;
+  margin-top: 14px;
+  border: 0;
+  background: #86ced8;
+  color: #fff;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vaccinationUsageViewButton:hover {
+  background: #72c2ce;
+}
+
+.vaccinationUsageTableCard {
+  width: 100%;
+  min-height: 170px;
+  margin-top: 4px;
+  padding: 9px 6px 10px;
+}
+
+.vaccinationUsageToolbar {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.vaccinationUsageExcelButton {
+  min-width: 58px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid #999;
+  border-radius: 0;
+  background: #f7f7f7;
+  color: #111;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.vaccinationUsageExcelButton:hover {
+  background: #e9ecef;
+}
+
+.vaccinationUsageSearch {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #17212b;
+  font-size: 15px;
+}
+
+.vaccinationUsageSearch input {
+  width: 165px;
+  height: 34px;
+  padding: 2px 6px;
+  border: 1px solid #b8b8b8;
+  border-radius: 0;
+  background: #fff;
+  font: inherit;
+}
+
+.vaccinationUsageTableScroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.vaccinationUsageTable {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: #111;
+  font-size: 14px;
+}
+
+.vaccinationUsageTable th {
+  height: 38px;
+  padding: 0 10px;
+  border-bottom: 1px solid #777;
+  background: #f7f8f9;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.vaccinationUsageTable th:nth-child(1) {
+  width: 24%;
+}
+
+.vaccinationUsageTable th:nth-child(2) {
+  width: 27%;
+}
+
+.vaccinationUsageTable th:nth-child(3),
+.vaccinationUsageTable th:nth-child(4) {
+  width: 16%;
+}
+
+.vaccinationUsageTable th:nth-child(5) {
+  width: 17%;
+}
+
+.vaccinationUsageTable th > span:first-child {
+  vertical-align: middle;
+}
+
+.vaccinationUsageSortIcon {
+  float: right;
+  color: #d7d7d7;
+  font-size: 13px;
+  line-height: 12px;
+  text-align: center;
+}
+
+.vaccinationUsageSortToggle {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  line-height: 12px;
+  cursor: pointer;
+}
+
+.vaccinationUsageSortToggle:hover {
+  background: #e9ecef;
+}
+
+.vaccinationUsageSortToggle:focus-visible {
+  outline: 1px solid #8392d7;
+}
+
+.vaccinationUsageSortActive {
+  color: #8392d7;
+}
+
+.vaccinationUsageTable td {
+  height: 37px;
+  border-bottom: 1px solid #202020;
+  background: #e9ecef;
+}
+
+.vaccinationUsageEmptyState {
+  color: #111;
+  font-size: 15px;
+  text-align: center;
+}
+
+.vaccinationUsageTableFooter {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: space-between;
+  color: #4b5560;
+  font-size: 15px;
+}
+
+.vaccinationUsageTableFooter nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.vaccinationUsageTableFooter button {
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  color: #4b5560;
+  font: inherit;
+  cursor: default;
+}
+
+.vaccinationUsageTableFooter button:disabled {
+  opacity: 1;
+}
+
+@media (max-width: 720px) {
+  .vaccinationUsageReport {
+    width: 96%;
+  }
+
+  .vaccinationUsageFilterCard {
+    padding: 10px 12px 14px;
+  }
+
+  .vaccinationUsageFilterGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 14px;
+    margin-top: 22px;
+  }
+
+  .vaccinationUsageViewButton {
+    grid-column: 1 / -1;
+  }
+
+  .vaccinationUsageTitle {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .vaccinationUsageFilterGrid {
+    grid-template-columns: 1fr;
+  }
+}
