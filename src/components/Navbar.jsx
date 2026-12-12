@@ -502,7 +502,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/opex-object-configuration"
+                    href="/configuration/opex-object"
                     onClick={handleLinkClick}
                   >
                     Opex Object Configuration
