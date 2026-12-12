@@ -494,7 +494,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/treasury-code-configuration"
+                    href="/configuration/treasury-code"
                     onClick={handleLinkClick}
                   >
                     Treasury Code Configuration
