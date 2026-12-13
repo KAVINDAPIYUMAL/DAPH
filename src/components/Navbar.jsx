@@ -510,7 +510,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/dairy-knowledge-configuration"
+                    href="/configuration/dairy-knowledge"
                     onClick={handleLinkClick}
                   >
                     Dairy Knowledge Configuration
