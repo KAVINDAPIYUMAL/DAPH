@@ -67,7 +67,7 @@ const FARM_CARDS = [
   },
   {
     title: "AI Process",
-    href: "/farm/farm/aiprocess",
+    href: "/farm/aiprocess",
     image: "/images/animaldata.jpg",
     fallbackImage: "/images/search.jpg",
   },
