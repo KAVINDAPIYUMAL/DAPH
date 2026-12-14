@@ -409,10 +409,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItemGroup}>
                   <div className={styles.dropdownItem}>
-                    <Link
-                      href="/reports/cash-in-hand-report"
-                      onClick={handleLinkClick}
-                    >
+                    <Link href="/report/cash-in-hand" onClick={handleLinkClick}>
                       Cash In Hand Report
                     </Link>
                   </div>
@@ -451,10 +448,7 @@ export default function Navbar() {
                 </div>
                 <div>
                   <div className={styles.dropdownItem}>
-                    <Link
-                      href="/reports/daily-tasks-report"
-                      onClick={handleLinkClick}
-                    >
+                    <Link href="/report/daily-tasks" onClick={handleLinkClick}>
                       Daily Tasks Report
                     </Link>
                   </div>

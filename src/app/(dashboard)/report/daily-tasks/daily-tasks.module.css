@@ -1,0 +1,289 @@
+.pageStack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mainCard {
+  background-color: #ffffff;
+  padding: 20px 24px 22px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.filterGridRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 18px;
+  align-items: start;
+  width: 100%;
+  min-width: 0;
+  margin-top: 6px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.fieldGroup button,
+.fieldGroup input,
+.fieldGroup div {
+  border-radius: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.fieldGroup button {
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  height: 36px;
+  font-size: 13.5px;
+  color: #495057;
+  width: 100%;
+}
+
+.viewBtnRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+  width: 100%;
+}
+
+.viewCrimsonBtn {
+  width: 310px;
+  max-width: 100%;
+  height: 36px;
+  background-color: #660000;
+  color: #ffffff;
+  border: 1px solid #660000;
+  border-radius: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.viewCrimsonBtn:hover {
+  background-color: #138496;
+  border-color: #138496;
+}
+
+.feedbackText {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #660000;
+  word-break: break-word;
+}
+
+.printStripCard {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 14px 24px;
+}
+
+.printOutlineBtn {
+  height: 34px;
+  padding: 0 26px;
+  background-color: #ffffff;
+  color: #212529;
+  border: 1px solid #8c8c8c;
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.printOutlineBtn:hover {
+  background-color: #343a40;
+  color: #ffffff;
+  border: none;
+}
+
+.reportCard {
+  background-color: #ffffff;
+  min-height: 112px;
+  padding: 16px 20px 22px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.metaHeaderBlock {
+  margin-bottom: 14px;
+}
+
+.reportSubHeading {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.metaLine {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.tableScrollWrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.reportTable {
+  width: 100%;
+  min-width: 1680px;
+  border-collapse: collapse;
+  background-color: #f4f4f4;
+  color: #212529;
+  font-size: 11.5px;
+}
+
+.reportTable th,
+.reportTable td {
+  border: 1px solid #d4d4d4;
+  padding: 7px 6px;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.25;
+  box-sizing: border-box;
+}
+
+.thDate {
+  min-width: 68px;
+  font-weight: 600;
+}
+
+.thGroup {
+  font-weight: 600;
+}
+
+.thPlaces {
+  min-width: 96px;
+  font-weight: 600;
+}
+
+.thVehicle {
+  min-width: 105px;
+  font-weight: 600;
+}
+
+.thDuties {
+  min-width: 150px;
+  font-weight: 600;
+}
+
+.thSub {
+  min-width: 78px;
+  font-weight: 600;
+}
+
+.leftTextCell {
+  text-align: left !important;
+}
+
+.emptyRowCell {
+  height: 44px;
+  background-color: #f4f4f4;
+}
+
+@media screen and (max-width: 960px) {
+  .filterGridRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .viewCrimsonBtn {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .mainCard,
+  .printStripCard,
+  .reportCard {
+    padding: 14px 12px 18px;
+  }
+}
+
+/* Isolate report block in Print Preview matching image_971365.png */
+@media print {
+  .noPrint {
+    display: none !important;
+  }
+
+  .printableReportArea {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background-color: #ffffff;
+    box-shadow: none;
+    padding: 10px 12px;
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .metaHeaderBlock {
+    margin-bottom: 10px;
+  }
+
+  .reportSubHeading {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+
+  .metaLine {
+    font-size: 10px;
+    margin-bottom: 5px;
+  }
+
+  .tableScrollWrap {
+    overflow: visible;
+  }
+
+  .reportTable {
+    min-width: 0;
+    width: 100%;
+    table-layout: fixed;
+    background-color: #ffffff;
+    font-size: 6.5px;
+  }
+
+  .reportTable th,
+  .reportTable td {
+    padding: 3px 2px;
+    border: 1px solid #cccccc;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .thDate,
+  .thPlaces,
+  .thVehicle,
+  .thDuties,
+  .thSub {
+    min-width: 0;
+  }
+}
