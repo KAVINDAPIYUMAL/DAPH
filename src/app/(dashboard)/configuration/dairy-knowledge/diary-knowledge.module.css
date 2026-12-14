@@ -1,0 +1,235 @@
+.pageStack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mainCard {
+  background-color: #ffffff;
+  padding: 20px 24px 26px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.topToolbarRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.filterLeftGroup {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+  flex: 1 1 360px;
+  min-width: 0;
+}
+
+.selectWrap {
+  width: 240px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.selectWrap button,
+.selectWrap input,
+.selectWrap div {
+  border-radius: 0;
+}
+
+.selectWrap button {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  height: 36px;
+  font-size: 13.5px;
+  color: #495057;
+}
+
+.viewDataBtn {
+  height: 36px;
+  padding: 0 34px;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #5bc0de;
+  border: 1px solid #46b8da;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.viewDataBtn:hover {
+  background-color: #31b0d5;
+  border-color: #269abc;
+}
+
+.addVideoBtn {
+  height: 36px;
+  padding: 0 22px;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #28a745;
+  border: 1px solid #28a745;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.addVideoBtn:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.viewDataBtn:disabled,
+.addVideoBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.tableWrap {
+  margin-top: 16px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableWrap button,
+.tableWrap input {
+  border-radius: 0;
+}
+
+.urlLink {
+  color: #0d6efd;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.urlLink:hover {
+  text-decoration: underline;
+}
+
+.feedbackText {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #660000;
+  word-break: break-word;
+}
+
+/* Add Video Modal Form & Controls */
+.modalFormStack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #212529;
+  margin: 0;
+}
+
+.input {
+  width: 100%;
+  min-width: 0;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input::placeholder {
+  color: #6c757d;
+}
+
+.modalFooterActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+}
+
+.zeroRadiusBtn {
+  border-radius: 0;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13.5px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 768px) {
+  .mainCard {
+    padding: 12px 10px 18px;
+  }
+
+  .topToolbarRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filterLeftGroup {
+    flex-direction: column;
+    align-items: stretch;
+    flex: none;
+    width: 100%;
+  }
+
+  .selectWrap {
+    width: 100%;
+  }
+
+  .viewDataBtn,
+  .addVideoBtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .modalFooterActions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .zeroRadiusBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
