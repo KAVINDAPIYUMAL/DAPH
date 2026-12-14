@@ -5,7 +5,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  padding: 20px;
   overflow-y: auto;
   z-index: 9990;
 }
@@ -13,36 +13,41 @@
 .modalDialog {
   background-color: #ffffff;
   width: 100%;
-  max-width: 540px;
-  max-height: calc(100vh - 32px);
+  max-width: 1040px;
+  max-height: calc(100vh - 40px);
   display: flex;
   flex-direction: column;
+  flex-shrink: 0;
   margin: auto;
   border-radius: 0;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
   overflow: hidden;
 }
 
 .sm {
-  max-width: 400px;
+  max-width: 480px;
 }
 
 .md {
-  max-width: 540px;
+  max-width: 720px;
 }
 
 .lg {
-  max-width: 720px;
+  max-width: 1040px;
+}
+
+.xl {
+  max-width: 1180px;
 }
 
 .modalHeader {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 16px;
-  background-color: #ffffff;
+  padding: 13px 18px;
+  background-color: #f1f1f1;
   color: #212529;
-  border-bottom: 1px solid #dee2e6;
+  border-bottom: 1px solid #dcdcdc;
   border-radius: 0;
   flex-shrink: 0;
 }
@@ -65,28 +70,61 @@
   background: transparent;
   border: none;
   border-radius: 0;
-  color: inherit;
+  color: #6c757d;
   font-size: 20px;
+  font-weight: 500;
   line-height: 1;
   padding: 2px 6px;
   cursor: pointer;
 }
 
+.modalHeaderDanger .modalCloseBtn {
+  color: #ffffff;
+}
+
 .modalCloseBtn:hover {
-  opacity: 0.8;
+  color: #212529;
+  opacity: 0.85;
+}
+
+.modalHeaderDanger .modalCloseBtn:hover {
+  color: #ffffff;
 }
 
 .modalBody {
-  padding: 16px;
+  padding: 18px 20px 14px;
   overflow-y: auto;
   flex: 1 1 auto;
   min-width: 0;
 }
 
 .modalFooter {
-  padding: 12px 16px;
-  border-top: 1px solid #dee2e6;
+  padding: 12px 20px 16px;
+  border-top: 1px solid #e9ecef;
   background-color: #ffffff;
   border-radius: 0;
   flex-shrink: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .modalBackdrop {
+    padding: 12px 10px;
+  }
+
+  .modalDialog,
+  .sm,
+  .md,
+  .lg,
+  .xl {
+    max-width: 100%;
+    max-height: calc(100vh - 24px);
+  }
+
+  .modalBody {
+    padding: 14px 12px 10px;
+  }
+
+  .modalFooter {
+    padding: 10px 12px 14px;
+  }
 }
