@@ -1,0 +1,265 @@
+.pageStack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mainCard {
+  background-color: #ffffff;
+  padding: 20px 24px 24px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.filterControlsRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.dateFieldGroup {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 245px;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.label {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #212529;
+  margin: 0;
+}
+
+.dateInput {
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: #6c757d;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.dateInputFocused {
+  background-color: #ffffff;
+  color: #212529;
+  border: 2px solid #80bdff;
+}
+
+.viewBtn {
+  width: 310px;
+  max-width: 100%;
+  height: 36px;
+  padding: 0 24px;
+  background-color: #660000;
+  color: #ffffff;
+  border: 1px solid #660000;
+  border-radius: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.viewBtn:hover {
+  background-color: #4a0000;
+  border-color: #4a0000;
+}
+
+.calendarPopup {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  width: 176px;
+  max-width: calc(100vw - 24px);
+  background-color: #ffffff;
+  border: 1px solid #c5c5c5;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  padding: 6px 8px 6px;
+  z-index: 9500;
+  box-sizing: border-box;
+}
+
+.calendarTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.calendarMonthTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.calendarArrowBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1;
+  padding: 2px 5px;
+  cursor: pointer;
+}
+
+.calendarArrowBtn:hover {
+  background-color: #f0f0f0;
+  color: #000000;
+}
+
+.calendarWeekRow {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.weekdayCell {
+  font-size: 11px;
+  font-weight: 600;
+  color: #333333;
+  padding: 2px 0;
+}
+
+.calendarDaysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.dayButton {
+  height: 22px;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 11px;
+  color: #333333;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dayButton:hover {
+  background-color: #e9ecef;
+}
+
+.mutedDayButton {
+  color: #b5b5b5;
+}
+
+.selectedDayButton {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.selectedDayButton:hover {
+  background-color: #0b5ed7;
+}
+
+.calendarBottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding-top: 4px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.calendarActionLink {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #0d6efd;
+  font-size: 11px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.calendarActionLink:hover {
+  text-decoration: underline;
+}
+
+.feedbackText {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #660000;
+  word-break: break-word;
+}
+
+.tableCard {
+  background-color: #ffffff;
+  padding: 18px 24px 22px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.tableWrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableWrap button,
+.tableWrap input,
+.tableWrap select {
+  border-radius: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .mainCard,
+  .tableCard {
+    padding: 14px 12px 18px;
+  }
+
+  .filterControlsRow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .dateFieldGroup,
+  .viewBtn {
+    width: 100%;
+  }
+
+  .calendarPopup {
+    width: 100%;
+    max-width: 240px;
+  }
+}
