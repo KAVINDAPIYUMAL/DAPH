@@ -435,10 +435,7 @@ export default function Navbar() {
                     </Link>
                   </div>
                   <div className={styles.dropdownItem}>
-                    <Link
-                      href="/reports/allocation-utilization-report"
-                      onClick={handleLinkClick}
-                    >
+                    <Link href="/report/allocation" onClick={handleLinkClick}>
                       Allocation Utilization Report
                     </Link>
                   </div>
