@@ -1,0 +1,479 @@
+.pageContainer {
+  width: 100%;
+  padding: 16px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e5e9;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px 22px 24px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  color: #212529;
+  line-height: 1.25;
+}
+
+/* Green + Add New Cash Button */
+.addNewCashBtn {
+  height: 38px;
+  padding: 0 16px;
+  background-color: #28a745;
+  color: #ffffff;
+  border: 1px solid #28a745;
+  border-radius: 0;
+  font-size: 14.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.addNewCashBtn:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.plusSign {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* Account Type Field */
+.accountTypeGroup {
+  width: 270px;
+  max-width: 100%;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15.5px;
+  font-weight: 400;
+  color: #212529;
+}
+
+.pickerBox {
+  position: relative;
+  width: 100%;
+}
+
+.accountSelectBtn {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 15px;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.accountSelectBtn:hover {
+  background-color: #dde2e6;
+  border-color: #80bdff;
+}
+
+.accountSelectOpen {
+  background-color: #d6dde3;
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.placeholderText {
+  color: #7a8288;
+}
+
+.selectedText {
+  color: #212529;
+}
+
+.caret {
+  font-size: 10px;
+  color: #495057;
+}
+
+.accountMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 420px;
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+  z-index: 50;
+}
+
+.accountOption {
+  padding: 8px 14px;
+  font-size: 14px;
+  color: #212529;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.accountOption:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.accountOptionActive {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.accountOptionActive:hover {
+  background-color: #0b5ed7;
+  color: #ffffff;
+}
+
+/* Table Toolbar */
+.tableToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.entriesWrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+}
+
+.entriesLabel {
+  font-size: 15px;
+  color: #212529;
+}
+
+.pageSizeBox {
+  position: relative;
+}
+
+.pageSizeBtn {
+  height: 30px;
+  min-width: 54px;
+  padding: 0 8px;
+  background-color: #ffffff;
+  color: #212529;
+  border: 1px solid #adb5bd;
+  border-radius: 0;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.pageSizeBtn:hover {
+  border-color: #80bdff;
+}
+
+.pageSizeMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 54px;
+  list-style: none;
+  margin: 0;
+  padding: 2px 0;
+  background-color: #ffffff;
+  border: 1px solid #80bdff;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 45;
+}
+
+.pageSizeItem {
+  padding: 4px 8px;
+  font-size: 13.5px;
+  color: #212529;
+  cursor: pointer;
+}
+
+.pageSizeItem:hover {
+  background-color: #e9ecef;
+}
+
+.pageSizeItemActive,
+.pageSizeItemActive:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.searchWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.searchLabel {
+  font-size: 15px;
+  color: #212529;
+}
+
+.searchInput {
+  width: 210px;
+  height: 32px;
+  padding: 4px 8px;
+  font-size: 14px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.searchInput:focus {
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+/* Data Table */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.th {
+  padding: 12px 10px;
+  text-align: left;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #212529;
+  border-bottom: 1px solid #212529;
+  white-space: nowrap;
+}
+
+.sortBtn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #212529;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Stacked Up/Down Triangles matching Reference */
+.sortArrowsStack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  gap: 1px;
+  flex-shrink: 0;
+}
+
+.triUp,
+.triDown {
+  font-size: 8px;
+  line-height: 0.85;
+}
+
+.triMuted {
+  color: #adb5bd;
+}
+
+.triActive {
+  color: #495057;
+}
+
+.emptyRowTd {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 14.5px;
+  color: #212529;
+  background-color: #f4f5f7;
+  border-top: 1px solid #dee2e6;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Pagination Row */
+.paginationBar {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.infoText {
+  margin: 0;
+  font-size: 14.5px;
+  color: #212529;
+}
+
+.navButtonsGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pageNavBtn {
+  height: 36px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  color: #333333;
+  border: none;
+  border-radius: 0;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.pageNavBtn:hover:not(:disabled) {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.pageNavBtn:disabled {
+  color: #6c757d;
+  cursor: default;
+}
+
+.pageFooter {
+  margin-top: 4px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Dark Maroon Required Modal */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modalBox {
+  width: 100%;
+  max-width: 520px;
+  background-color: #6b0000;
+  color: #ffffff;
+  border-radius: 4px;
+  padding: 32px 28px 28px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+
+.errorIconRing {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  border: 3px solid #e57373;
+  color: #e57373;
+  font-size: 34px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalTitle {
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.modalMessage {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: #f8f9fa;
+  line-height: 1.4;
+}
+
+.okBtn {
+  min-width: 82px;
+  height: 42px;
+  padding: 0 22px;
+  background-color: #2185d0;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.okBtn:hover {
+  background-color: #166ab0;
+}
+
+@media (max-width: 600px) {
+  .headerRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .accountTypeGroup {
+    width: 100%;
+  }
+
+  .searchInput {
+    width: 100%;
+  }
+}
