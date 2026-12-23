@@ -1,0 +1,525 @@
+.pageWrapper {
+  width: 100%;
+  padding: 16px 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card,
+.submitCard {
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+  padding: 18px 20px 20px;
+}
+
+.pageTitle {
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #212529;
+  line-height: 1.25;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* 4-Column Form Grid */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 16px;
+  align-items: end;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  position: relative;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #212529;
+}
+
+.spacerLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  visibility: hidden;
+  user-select: none;
+}
+
+.pickerBox {
+  position: relative;
+  width: 100%;
+}
+
+/* Budget Year Input + Decade Picker Popup */
+.yearInput {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 15px;
+  color: #212529;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.yearInput:hover {
+  background-color: #dde2e6;
+  border-color: #80bdff;
+}
+
+.yearInputActive {
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.yearPopup {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 245px;
+  background-color: #ffffff;
+  border: 1px solid #d0d5dd;
+  border-radius: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 10px 12px 12px;
+  z-index: 50;
+}
+
+.yearPopup::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 24px;
+  width: 12px;
+  height: 12px;
+  background-color: #ffffff;
+  border-top: 1px solid #d0d5dd;
+  border-left: 1px solid #d0d5dd;
+  transform: rotate(45deg);
+}
+
+.yearPopupHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.decadeNavBtn {
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+  color: #333333;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.decadeNavBtn:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.decadeTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #212529;
+}
+
+.yearGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.yearCellBtn {
+  height: 36px;
+  background-color: #ffffff;
+  color: #212529;
+  border: none;
+  border-radius: 0;
+  font-size: 14.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.yearCellBtn:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.yearOutside {
+  color: #9aa0a6;
+}
+
+.yearSelected,
+.yearSelected:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Searchable Select Trigger & Menu */
+.selectTrigger {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 15px;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.selectTrigger:hover {
+  background-color: #d6dde3;
+  border-color: #80bdff;
+}
+
+.selectTriggerOpen {
+  background-color: #ced4da;
+  border-color: #8a96a3;
+}
+
+.placeholderText {
+  color: #6c757d;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selectedText {
+  color: #212529;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caret {
+  font-size: 10px;
+  color: #495057;
+  flex-shrink: 0;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 480px;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+  z-index: 40;
+}
+
+.searchOnlyMenu {
+  width: 100%;
+  max-width: 100%;
+  padding: 4px;
+}
+
+.searchWrap {
+  padding: 8px;
+  background-color: #ffffff;
+}
+
+.searchOnlyMenu .searchWrap {
+  padding: 6px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 34px;
+  padding: 4px 10px;
+  font-size: 14.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 2px solid #80bdff;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+.actionRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 8px 8px;
+  gap: 6px;
+  background-color: #ffffff;
+}
+
+.actionBtn {
+  min-height: 40px;
+  padding: 4px 8px;
+  font-size: 14px;
+  color: #212529;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.15;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.actionBtn:hover {
+  background-color: #e2e6ea;
+  color: #000000;
+}
+
+.optionsList {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0 6px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.emptyOption {
+  padding: 8px 14px;
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.optionItem {
+  padding: 8px 16px;
+  font-size: 14.5px;
+  color: #212529;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.optionItem:hover {
+  background-color: #e9ecef;
+  color: #000000;
+}
+
+.optionSelected {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.optionSelected:hover {
+  background-color: #0b5ed7;
+  color: #ffffff;
+}
+
+.checkMark {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.numberInput {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 15px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.numberInput:hover {
+  border-color: #80bdff;
+  background-color: #fcfcfd;
+}
+
+.numberInput:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+/* Teal/Cyan ADD & Submit Buttons */
+.tealBtn,
+.submitBtn {
+  height: 38px;
+  background-color: #0097a7;
+  color: #ffffff;
+  border: 1px solid #0097a7;
+  border-radius: 0;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.tealBtn {
+  width: 100%;
+  padding: 0 16px;
+}
+
+.tealBtn:hover,
+.submitBtn:hover {
+  background-color: #007c8a;
+  border-color: #007c8a;
+}
+
+/* Middle Table Section */
+.tableScroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 15px;
+}
+
+.th {
+  padding: 13px 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 11px 14px;
+  border: 1px solid #dee2e6;
+  color: #212529;
+  white-space: nowrap;
+}
+
+.emptyRowSpace {
+  height: 10px;
+  padding: 0 !important;
+  border: none !important;
+  background-color: #ffffff;
+}
+
+/* Bottom Submit Card */
+.submitCard {
+  padding: 14px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submitBtn {
+  min-width: 195px;
+  padding: 0 24px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .submitCard {
+    justify-content: stretch;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+}
+
+/* Modal */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modalBox {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 0;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+}
+
+.modalTitle {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.modalText {
+  margin: 0 0 18px;
+  font-size: 15px;
+  color: #495057;
+}
+
+.okBtn {
+  padding: 8px 22px;
+  background-color: #0097a7;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.okBtn:hover {
+  background-color: #007c8a;
+}
