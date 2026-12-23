@@ -33,7 +33,8 @@
 
 .trigger:focus {
   outline: none;
-  border-color: #80bdff;
+  border-color: #6cb9ff;
+  box-shadow: 0 0 0 3px rgba(108, 185, 255, 0.3);
 }
 
 .disabled {

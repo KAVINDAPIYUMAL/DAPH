@@ -1,0 +1,302 @@
+.pageStack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mainCard {
+  background-color: #ffffff;
+  padding: 20px 24px 26px;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.headerActionRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.addCategoryLinkBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: #2e7d32;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 4px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.addCategoryLinkBtn:hover {
+  color: #1b5e20;
+  text-decoration: underline;
+}
+
+.plusSign {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tableWrap {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tableWrap button,
+.tableWrap input {
+  border-radius: 0;
+}
+
+.pdfBtn {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #212529;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.pdfBtn:hover {
+  background-color: #dee2e6;
+}
+
+/* Bigger Row Action Icons */
+.updateIconBtn,
+.deleteIconBtn,
+.historyIconBtn {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  padding: 4px 8px;
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.12s ease,
+    opacity 0.12s ease;
+}
+
+.updateIconBtn {
+  color: #2e7d32;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.updateIconBtn:hover {
+  color: #1b5e20;
+  transform: scale(1.12);
+}
+
+.deleteIconBtn {
+  color: #dc3545;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.deleteIconBtn:hover {
+  color: #a71d2a;
+  transform: scale(1.12);
+}
+
+.historyIconBtn {
+  color: #2e7d32;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.historyIconBtn:hover {
+  color: #1b5e20;
+  transform: scale(1.12);
+}
+
+.feedbackText {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #660000;
+  word-break: break-word;
+}
+
+/* Modal Form & Controls matching screenshot */
+.modalFormStack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 30px;
+  width: 100%;
+  min-width: 0;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  min-width: 0;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #212529;
+  margin: 0;
+}
+
+.input {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input::placeholder {
+  color: #6c757d;
+}
+
+.selectFieldWrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.selectFieldWrap button,
+.selectFieldWrap input,
+.selectFieldWrap div {
+  border-radius: 0;
+}
+
+.selectFieldWrap button {
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  height: 38px;
+  font-size: 13.5px;
+  color: #212529;
+}
+
+.statusSelectWrap {
+  position: relative;
+  z-index: 30;
+}
+
+.statusSelectWrap [aria-selected="true"],
+.statusSelectWrap [class*="selected"],
+.statusSelectWrap [class*="activeOption"] {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+}
+
+.modalFooterActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.zeroRadiusBtn {
+  border-radius: 0 !important;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13.5px;
+}
+
+/* History Modal Table */
+.historyTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.historyTable {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #212529;
+}
+
+.historyTable th,
+.historyTable td {
+  border: 1px solid #dee2e6;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.historyTable th {
+  font-weight: 600;
+  background-color: #ffffff;
+}
+
+.historyIdGreenCell {
+  background-color: #2e7d32;
+  color: #ffffff;
+  font-weight: 500;
+  text-align: center;
+  width: 44px;
+}
+
+.terminatePrompt {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #212529;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 768px) {
+  .mainCard {
+    padding: 14px 12px 20px;
+  }
+
+  .headerActionRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .addCategoryLinkBtn {
+    margin-left: 0;
+    justify-content: flex-end;
+  }
+
+  .modalFooterActions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .zeroRadiusBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}

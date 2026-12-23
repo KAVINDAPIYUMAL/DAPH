@@ -1,0 +1,154 @@
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.dropdownWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.trigger {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 3px;
+  background-color: #ececec;
+  color: #8c9197;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.triggerSelected {
+  color: #1f2937;
+}
+
+.triggerText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arrow {
+  width: 9px;
+  height: 7px;
+  color: #43484e;
+  margin-right: 1px;
+  flex-shrink: 0;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  z-index: 60;
+  width: 100%;
+  min-width: 240px;
+  background-color: #ffffff;
+  border: 1px solid #cfd4da;
+  border-radius: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+}
+
+.searchBox {
+  padding: 7px 7px 6px;
+  background-color: #ffffff;
+}
+
+.searchInput {
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
+  border: 2px solid #9ec5fe;
+  border-radius: 3px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-size: 13px;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: #6ea8fe;
+}
+
+.actionsRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f8f9fa;
+}
+
+.actionBtn {
+  height: 31px;
+  border: none;
+  background: transparent;
+  color: #202124;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.actionBtn:first-child {
+  border-right: 1px solid #e5e7eb;
+}
+
+.actionBtn:hover {
+  background-color: #eceff1;
+}
+
+.optionsList {
+  max-height: 295px;
+  overflow-y: auto;
+  padding: 4px 0;
+  background-color: #ffffff;
+}
+
+.optionsList::-webkit-scrollbar {
+  width: 12px;
+}
+
+.optionsList::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}
+
+.optionsList::-webkit-scrollbar-thumb {
+  background-color: #9aa0a6;
+  border: 2px solid #f1f3f4;
+}
+
+.optionItem {
+  width: 100%;
+  padding: 7px 14px;
+  border: none;
+  background: transparent;
+  color: #202124;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  display: block;
+}
+
+.optionItem:hover {
+  background-color: #f1f3f4;
+}
+
+.optionSelected {
+  background-color: #e8f0fe;
+  color: #174ea6;
+  font-weight: 500;
+}

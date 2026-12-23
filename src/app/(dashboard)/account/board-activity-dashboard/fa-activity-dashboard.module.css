@@ -1,0 +1,432 @@
+.pageContainer {
+  width: 100%;
+  padding: 16px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filterCard {
+  background-color: #ffffff;
+  border: 1px solid #e2e5e9;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px 22px 24px;
+}
+
+.topRowGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 16px;
+  align-items: start;
+}
+
+.bottomRowGrid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr);
+  column-gap: 18px;
+  row-gap: 16px;
+  align-items: start;
+}
+
+.fieldGroup,
+.submitCol {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  position: relative;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.labelSpacer {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  visibility: hidden;
+  user-select: none;
+}
+
+.pickerBox {
+  position: relative;
+  width: 100%;
+}
+
+/* Gray Date Inputs & Dropdown Triggers */
+.grayDateInput,
+.selectTrigger {
+  width: 100%;
+  height: 40px;
+  padding: 6px 12px;
+  font-size: 15.5px;
+  background-color: #f1f3f5;
+  border: 1px solid #d0d5dd;
+  border-radius: 0;
+  box-sizing: border-box;
+  outline: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.grayDateInput {
+  color: #212529;
+  cursor: pointer;
+}
+
+.selectTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.grayDateInput:hover,
+.selectTrigger:hover {
+  background-color: #e6eaee;
+  border-color: #80bdff;
+}
+
+.focusBlue,
+.selectTriggerOpen {
+  border: 2px solid #80bdff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.placeholderText {
+  color: #8c939a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.valueText {
+  color: #212529;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caret {
+  font-size: 10px;
+  color: #495057;
+  flex-shrink: 0;
+}
+
+/* Calendar Popup */
+.calendarPopup {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 264px;
+  background-color: #ffffff;
+  border: 1px solid #d0d5dd;
+  border-radius: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 10px 12px 12px;
+  z-index: 60;
+}
+
+.calendarPopup::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 24px;
+  width: 12px;
+  height: 12px;
+  background-color: #ffffff;
+  border-top: 1px solid #d0d5dd;
+  border-left: 1px solid #d0d5dd;
+  transform: rotate(45deg);
+}
+
+.calendarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.calNavBtn {
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  color: #333333;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calNavBtn:hover {
+  background-color: #e9ecef;
+}
+
+.calMonthTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #212529;
+}
+
+.calWeekRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 4px;
+}
+
+.calWeekCell {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #212529;
+  padding: 4px 0;
+}
+
+.calDaysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.calDayBtn {
+  height: 30px;
+  background-color: #ffffff;
+  color: #212529;
+  border: none;
+  border-radius: 0;
+  font-size: 13.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calDayBtn:hover {
+  background-color: #e9ecef;
+}
+
+.calDayOutside {
+  color: #9aa0a6;
+}
+
+.calDaySelected,
+.calDaySelected:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Searchable Dropdown Menu */
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 440px;
+  background-color: #ffffff;
+  border: 1px solid #d0d5dd;
+  border-radius: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  z-index: 55;
+}
+
+.searchWrap {
+  padding: 8px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 34px;
+  padding: 4px 10px;
+  font-size: 14.5px;
+  color: #212529;
+  background-color: #ffffff;
+  border: 2px solid #80bdff;
+  border-radius: 0;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.22);
+}
+
+.actionRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 0 8px 8px;
+}
+
+.actionBtn {
+  height: 34px;
+  background-color: #f8f9fa;
+  color: #212529;
+  border: 1px solid #e9ecef;
+  border-radius: 0;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.actionBtn:hover {
+  background-color: #e2e6ea;
+}
+
+.optionsList {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 6px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.emptyOption {
+  padding: 8px 14px;
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.optionItem {
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #212529;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.optionItem:hover {
+  background-color: #e9ecef;
+}
+
+.optionSelected {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.optionSelected:hover {
+  background-color: #0b5ed7;
+  color: #ffffff;
+}
+
+.checkMark {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Maroon Submit Button + Hover Red Color Transition */
+.maroonSubmitBtn {
+  width: 100%;
+  height: 40px;
+  background-color: #6b0606;
+  color: #ffffff;
+  border: 1px solid #6b0606;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.maroonSubmitBtn:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+}
+
+.summaryBar {
+  margin-top: 16px;
+  padding: 10px 14px;
+  background-color: #f8f9fa;
+  border-left: 3px solid #6b0606;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: #212529;
+}
+
+.dismissBtn {
+  padding: 4px 10px;
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #ced4da;
+  border-radius: 0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dismissBtn:hover {
+  background-color: #e9ecef;
+}
+
+.pageFooter {
+  margin-top: 4px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Submit Loader Overlay */
+.loaderOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 900;
+}
+
+.deerLoader {
+  animation: pulseDeer 0.9s ease-in-out infinite;
+}
+
+@keyframes pulseDeer {
+  0%,
+  100% {
+    transform: scale(0.96);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .topRowGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bottomRowGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .submitCol {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .topRowGrid,
+  .bottomRowGrid {
+    grid-template-columns: 1fr;
+  }
+}

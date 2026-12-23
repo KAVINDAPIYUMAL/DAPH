@@ -1,53 +1,43 @@
 "use client";
 
-import { useEffect } from "react";
 import styles from "./Modal.module.css";
 
 export default function Modal({
   isOpen,
   onClose,
   title,
+  size = "md",
+  footer,
+  headerVariant = "default",
   children,
-  footer = null,
-  maxWidth = "960px",
 }) {
-  useEffect(() => {
-    if (!isOpen) return;
-
-    const handleKeyDown = (e) => {
-      if (e.key === "Escape" && onClose) {
-        onClose();
-      }
-    };
-
-    document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, onClose]);
-
   if (!isOpen) return null;
 
   return (
-    <div className={styles.backdrop} onClick={onClose}>
+    <div className={styles.modalBackdrop} onClick={onClose}>
       <div
-        className={styles.card}
-        style={{ maxWidth }}
+        className={`${styles.modalDialog} ${styles[size] || ""}`}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className={styles.header}>
-          <h3 className={styles.title}>{title}</h3>
+        <div
+          className={`${styles.modalHeader} ${
+            headerVariant === "danger" ? styles.modalHeaderDanger : ""
+          }`}
+        >
+          <h3 className={styles.modalTitle}>{title}</h3>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className={styles.closeBtn}
+            className={styles.modalCloseBtn}
           >
             &times;
           </button>
         </div>
 
-        <div className={styles.body}>{children}</div>
+        <div className={styles.modalBody}>{children}</div>
 
-        {footer && <div className={styles.footer}>{footer}</div>}
+        {footer && <div className={styles.modalFooter}>{footer}</div>}
       </div>
     </div>
   );

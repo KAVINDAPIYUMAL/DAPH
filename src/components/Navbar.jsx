@@ -134,7 +134,7 @@ export default function Navbar() {
               >
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/create-request-claim-barcode"
+                    href="/planning/create-barcode"
                     onClick={handleLinkClick}
                   >
                     Create Request Claim Barcode
@@ -159,7 +159,10 @@ export default function Navbar() {
                   </Link>
                 </div>
                 <div className={styles.dropdownItem}>
-                  <Link href="/request-claim-confirm" onClick={handleLinkClick}>
+                  <Link
+                    href="/planning/confirm-request-claims"
+                    onClick={handleLinkClick}
+                  >
                     Request Claim Confirm
                   </Link>
                 </div>
@@ -469,13 +472,13 @@ export default function Navbar() {
                 className={`${styles.dropdownMenu} ${openDropdown === "config" ? styles.show : ""}`}
               >
                 <div className={styles.dropdownItem}>
-                  <Link href="/user-config" onClick={handleLinkClick}>
+                  <Link href="/configuration/user" onClick={handleLinkClick}>
                     User Configuration
                   </Link>
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/area-code-configuration"
+                    href="/configuration/area-code"
                     onClick={handleLinkClick}
                   >
                     Area Code Configuration
@@ -483,7 +486,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/commercial-advance-account-category-configuration"
+                    href="/configuration/advance-account-category"
                     onClick={handleLinkClick}
                   >
                     Commercial Advance Account Category Configuration
@@ -491,7 +494,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/treasury-code-configuration"
+                    href="/configuration/treasury-code"
                     onClick={handleLinkClick}
                   >
                     Treasury Code Configuration
@@ -499,7 +502,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/opex-object-configuration"
+                    href="/configuration/opex-object"
                     onClick={handleLinkClick}
                   >
                     Opex Object Configuration
@@ -507,7 +510,7 @@ export default function Navbar() {
                 </div>
                 <div className={styles.dropdownItem}>
                   <Link
-                    href="/dairy-knowledge-configuration"
+                    href="/configuration/dairy-knowledge"
                     onClick={handleLinkClick}
                   >
                     Dairy Knowledge Configuration
